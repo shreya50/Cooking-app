@@ -1,0 +1,8 @@
+{
+  "name": "AI Cooking To-Do List",
+  "description": "An AI-powered application that helps you decide what to cook today and organizes it into an interactive to-do list based on your available time, budget, pantry items, dietary preferences, and energy level.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
